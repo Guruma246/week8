@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS + JS Animation Triggers</title>
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+  <h1>Part 3: CSS Animations Triggered by JavaScript</h1>
+
+  <!-- 1. Animate Box -->
+  <button class="btn-hover" onclick="triggerBoxAnimation()">Animate Box</button>
+  <div id="anim-box" class="box"></div>
+
+  <!-- 2. Card Flip -->
+  <div class="card" onclick="flipCard(this)">
+    <div class="card-inner">
+      <div class="card-front">Front</div>
+      <div class="card-back">Back</div>
+    </div>
+  </div>
+
+  <!-- 3. Loading Animation -->
+  <button class="btn-hover" onclick="toggleLoading()">Toggle Loading</button>
+  <div id="loading-spinner" class="spinner hidden"></div>
+
+  <!-- 4. Popup Modal -->
+  <button class="btn-hover" onclick="showModal()">Show Modal</button>
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <p>This is a popup modal!</p>
+      <button class="btn-hover" onclick="hideModal()">Close</button>
+    </div>
+  </div>
+<script src="index3.js"></script>
+  
+</body>
+</html>

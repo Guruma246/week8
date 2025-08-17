@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS + JavaScript Interactive Demo</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <h1>CSS3 + JavaScript Functions Demo</h1>
+
+  <!-- Change Message -->
+  <button class="btn-hover" onclick="changeMessage('Hello, CSS + JS World!')">Change Message</button>
+  <p id="message">Original message here...</p>
+
+  <!-- Calculate Area -->
+  <button class="btn-hover" onclick="calculateAndDisplayArea(5)">Calculate Area (r = 5)</button>
+  <p id="area-result"></p>
+
+  <!-- Toggle Animation -->
+  <button class="btn-hover" onclick="togglePulse()">Toggle Pulse Animation</button>
+  <div id="pulse-box" class="pulse">Pulsing...</div>
+
+  <!-- Slide Effect -->
+  <div class="slide-container">
+    <div class="slide-box">Hover to Slide Me</div>
+  </div>
+    <script src="index.js"></script>
+  </body>
+</html>
